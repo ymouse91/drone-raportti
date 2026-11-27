@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Drone – raporttigeneraattori",
+  "short_name": "Drone-raportti",
+  "description": "Drone-lautapelin raporttigeneraattori: neljä vaikeustasoa, lentokieltoalueet ja portaalit.",
+  "lang": "fi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbfaf5",
+  "theme_color": "#a36221",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "orientation": "any"
+}
